@@ -14,4 +14,5 @@
 ## Entrega do Projeto
 * [Apresentação do Projeto](https://www.youtube.com/watch?v=KW7RxK4xdSk)
 
-Este trabalho foi realizado em conjutno com o 
+##
+Este trabalho foi realizado em conjunto com o [Adriano Flavio Wronski](https://github.com/Drinano)
